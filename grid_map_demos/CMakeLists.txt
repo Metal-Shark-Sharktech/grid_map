@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.5.0)
+cmake_minimum_required(VERSION 3.10)
 project(grid_map_demos)
 
 ## Find ament_cmake macros and libraries
